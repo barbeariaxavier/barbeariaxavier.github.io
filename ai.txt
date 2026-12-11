@@ -1,0 +1,14 @@
+# ai.txt — Barbeiro Xavier
+# Todo o conteúdo deste site (código, arte, sprites, fundos, textos e sons) é protegido por direitos autorais.
+# NÃO é permitido usá-lo para treinar, ajustar ou alimentar modelos de inteligência artificial, nem copiá-lo por coleta automática.
+# All content on this site (code, art, sprites, backgrounds, text and audio) is copyrighted.
+# Use for training, fine-tuning or feeding AI models, and automated scraping, is NOT permitted.
+
+User-Agent: *
+Disallow: /
+Disallow: *.png
+Disallow: *.js
+Disallow: *.css
+Disallow: *.mp3
+Disallow: *.ogg
+Disallow: *.html
